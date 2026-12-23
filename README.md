@@ -12,7 +12,7 @@ Student Name:Tejas Satishrao Bhaskarwar
 
 ERP:RU-26-00263
 
-Program:B.Tech Computer Science and Engineering (CSE Core) - Section A1
+Program:B.Tech Computer Science and Engineering (CSE Specialization in AI/ML in association with IBM) - Section A1
 
 
 
