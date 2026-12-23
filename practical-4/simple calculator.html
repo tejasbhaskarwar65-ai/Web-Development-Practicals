@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+
+    <label for="num1">First Number:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label for="num2">Second Number:</label>
+    <input type="number" id="num2"><br><br>
+
+    <button id="add">Add (+)</button>
+    <button id="subtract">Subtract (-)</button>
+    <button id="multiply">Multiply (x)</button>
+    <button id="divide">Divide (/)</button>
+
+    <h2 id="result">Result: </h2>
+
+    <script>
+        // Get the number inputs and result element
+        var num1 = document.getElementById("num1");
+        var num2 = document.getElementById("num2");
+        var result = document.getElementById("result");
+
+        // Separate functions for each calculation
+        function add(a, b) {
+            return a + b;
+        }
+
+        function subtract(a, b) {
+            return a - b;
+        }
+
+        function multiply(a, b) {
+            return a * b;
+        }
+
+        function divide(a, b) {
+            if (b === 0) {
+                return "Cannot divide by zero";
+            } else {
+                return a / b;
+            }
+        }
+
+        // Show the result on the page
+        function showResult(answer) {
+            result.textContent = "Result: " + answer;
+        }
+
+        // Check that both fields are filled, then return the values
+        function inputsAreValid() {
+            if (num1.value === "" || num2.value === "") {
+                result.textContent = "Please enter both numbers";
+                return false;
+            }
+            return true;
+        }
+
+        // Button click events using addEventListener()
+        document.getElementById("add").addEventListener("click", function () {
+            if (inputsAreValid()) {
+                showResult(add(Number(num1.value), Number(num2.value)));
+            }
+        });
+
+        document.getElementById("subtract").addEventListener("click", function () {
+            if (inputsAreValid()) {
+                showResult(subtract(Number(num1.value), Number(num2.value)));
+            }
+        });
+
+        document.getElementById("multiply").addEventListener("click", function () {
+            if (inputsAreValid()) {
+                showResult(multiply(Number(num1.value), Number(num2.value)));
+            }
+        });
+
+        document.getElementById("divide").addEventListener("click", function () {
+            if (inputsAreValid()) {
+                showResult(divide(Number(num1.value), Number(num2.value)));
+            }
+        });
+    </script>
+</body>
+</html>
