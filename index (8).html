@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator | Practical 4</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a href="../index.html">← All Practicals</a><span>UNIT 4 · JAVASCRIPT FUNDAMENTALS</span></header>
+  <main class="page">
+    <section class="intro"><p class="eyebrow">JAVASCRIPT · DOM · EVENTS</p><h1>Simple<br><em>Calculator.</em></h1><p>Enter two numbers and choose an operation. The result is calculated using separate JavaScript functions.</p></section>
+    <section class="calculator">
+      <div class="calc-top"><span>QUICK CALC</span><span class="dots">● ● ●</span></div>
+      <label for="number1">First number</label><input id="number1" type="number" step="any" placeholder="Enter first number">
+      <label for="number2">Second number</label><input id="number2" type="number" step="any" placeholder="Enter second number">
+      <p class="operation-label">SELECT OPERATION</p>
+      <div class="operations">
+        <button type="button" data-operation="add" aria-label="Addition">+</button>
+        <button type="button" data-operation="subtract" aria-label="Subtraction">−</button>
+        <button type="button" data-operation="multiply" aria-label="Multiplication">×</button>
+        <button type="button" data-operation="divide" aria-label="Division">÷</button>
+      </div>
+      <div class="result-box"><span>RESULT</span><output id="result" aria-live="polite">—</output></div>
+      <p id="message" class="message" aria-live="polite">Choose an operation to calculate.</p>
+      <button type="button" id="clearButton" class="clear">Clear calculator</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
