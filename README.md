@@ -26,6 +26,7 @@ web-dev-practicals-set-b/
 ├── practical3/                    # Unit 3: Responsive College Course Page
 │   ├── practical3.html
 │   └── style.css
+
 ├── practical4.html  # Unit 4: Interactive Simple Calculator
 
 └── practical5/                    # Unit 5: College Event Website (GitHub Pages)
